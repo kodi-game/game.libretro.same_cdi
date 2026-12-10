@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.same_cdi"
 		name="Philips - CDi (SAME CDi)"
-		version="0.287.0.21"
+		version="0.287.0.22"
 		provider-name="MAMEdev">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -9,7 +9,7 @@
 	<extension point="kodi.gameclient"
 			library_@PLATFORM@="@LIBRARY_FILENAME@">
 		<platforms>Philips - CDi</platforms>
-		<extensions>chd|iso|cue|m3u</extensions>
+		<extensions>chd|iso|cue|nrg|m3u</extensions>
 		<supports_vfs>false</supports_vfs>
 		<supports_standalone>false</supports_standalone>
 		<supports_disc_control>true</supports_disc_control>
