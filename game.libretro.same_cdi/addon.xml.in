@@ -38,7 +38,7 @@
 		<description lang="da_DK">Same_CDI er en libretro-kerne til at spille CD-I-spil. Dette er en fork og ændring af Mame Libretro Core.</description>
 		<description lang="de_DE">SAME_CDI ist ein libretro-Core zum Spielen von CD-i-Spielen. Dies ist ein Fork und eine Modifikation von MAME libretro core.</description>
 		<description lang="en_GB">SAME_CDI is a libretro core to play CD-i games. This is a fork and modification of the MAME libretro core.</description>
-		<description lang="es_ES">SAME_CDI es un núcleo libretro para reproducir juegos CD-i. Se trata de una bifurcación y modificación del núcleo libretro MAME.</description>
+		<description lang="es_ES">SAME_CDI es un núcleo libretro para jugar a juegos CD-i. Se trata de una bifurcación y modificación del núcleo libretro de MAME.</description>
 		<description lang="fr_FR">SAME_CDI est un noyau libretro pour jouer à des jeux CD-i. Il s&apos;agit d&apos;un fork et d&apos;une modification du noyau MAME libretro.</description>
 		<description lang="ga">Is croí-leabharlann libretro é SAME_CDI chun cluichí CD-i a imirt. Is forc agus modhnú é seo ar chroí-leabharlann libretro MAME.</description>
 		<description lang="it_IT">SAME_CDI è un core libretro per giocare ai giochi CD-i. Si tratta di un fork e di una modifica del core libretro MAME.</description>
